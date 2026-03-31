@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-canvas text-ink font-body antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.2), transparent 28%),
+    radial-gradient(circle at right center, rgba(15, 118, 110, 0.15), transparent 32%),
+    linear-gradient(180deg, #fff8f1 0%, #f4efe7 100%);
+  min-height: 100vh;
+}
+
+input,
+select,
+textarea {
+  @apply outline-none;
+}
+
+.card-surface {
+  @apply rounded-3xl border border-white/60 bg-white/80 backdrop-blur;
+}
